@@ -1,6 +1,6 @@
 # CM DAA 2026
 
-Repositori kode program dan bukti eksekusi tugas CM mata kuliah **Desain & Analisis Algoritma** semester 3, meliputi implementasi Interpolation Search (Soal 1b) dan perbandingan algoritma penyelesaian 0/1 Knapsack (Soal 4).
+Repositori laporan, kode program, dan bukti eksekusi tugas CM mata kuliah **Desain & Analisis Algoritma** semester 3, meliputi implementasi Interpolation Search (Soal 1b) dan perbandingan algoritma penyelesaian 0/1 Knapsack (Soal 4).
 
 | Identitas | Keterangan |
 | --- | --- |
@@ -13,6 +13,8 @@ Repositori kode program dan bukti eksekusi tugas CM mata kuliah **Desain & Anali
 
 | Berkas/direktori | Keterangan |
 | --- | --- |
+| [CM_DAA_L0125130_Rahadyan_Hafiz_Arkana.pdf](CM_DAA_L0125130_Rahadyan_Hafiz_Arkana.pdf) | Laporan tugas CM dalam format PDF |
+| [CM_DAA_L0125130_Rahadyan_Hafiz_Arkana.docx](CM_DAA_L0125130_Rahadyan_Hafiz_Arkana.docx) | Dokumen laporan dalam format Word |
 | [soal1b_interpolation.py](soal1b_interpolation.py) | Implementasi dan pengujian Interpolation Search |
 | [soal4_backtracking.py](soal4_backtracking.py) | Penyelesaian 0/1 Knapsack dengan Backtracking serta pembandingan Greedy dan Dynamic Programming |
 | [Dataset/dataset_10.csv](Dataset/dataset_10.csv) | Dataset simulasi 10 paket bantuan |
