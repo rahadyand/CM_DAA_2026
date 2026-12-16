@@ -1,0 +1,8 @@
+P: K=19, idx=1, PASS
+Q: K=11, idx=6, PASS
+P: K=20, idx=-1, PASS
+kosong: K=10, idx=-1, PASS
+tunggal: K=10, idx=0, PASS
+seragam: K=10, idx=0, PASS
+di atas rentang: K=60, idx=-1, PASS
+di bawah rentang: K=5, idx=-1, PASS

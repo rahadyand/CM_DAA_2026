@@ -1,0 +1,9 @@
+Python 3.10.10
+Backtracking: P002, P004, P005 | weight=25 kg | score=860 | remaining=3 kg
+Greedy: P002, P004, P005 | weight=25 kg | score=860 | remaining=3 kg
+DP: P002, P004, P005 | weight=25 kg | score=860 | remaining=3 kg
+Backtracking: visited=51, pruned=8, feasible_leaves=18
+Greedy: ratio_comparisons=8, capacity_checks=5, selected=3
+DP: table_cells=174, base_cells=34, updated_cells=140
+DP: skip=140, take=92, alternatives=232, reconstruction_steps=5
+PASS: hasil layak, Backtracking cocok dengan penelusuran, DP optimum sama, berkas asli tidak berubah.
